@@ -1,0 +1,10 @@
+numpy
+pandas
+Pillow
+torch
+torchvision
+tqdm
+optuna
+matplotlib
+scipy
+pydensecrf
